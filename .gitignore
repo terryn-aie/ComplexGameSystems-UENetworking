@@ -1,0 +1,12 @@
+.idea/
+.vs/
+
+# Ignore this if ONLY working with programmers (only design/art needs this)
+Binaries/
+
+DerivedDataCache/
+Intermediate/
+Plugins/Developer/RiderLink/
+Saved/
+
+*.sln
